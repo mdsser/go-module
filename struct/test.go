@@ -25,3 +25,7 @@ func main() {
 	}
 	fmt.Printf("json str:%s\n", data) //json str:{"id":1,"Gender":"男"}
 }
+
+func test() {
+
+}
